@@ -74,7 +74,9 @@ latest experimental release. To reproduce either leg locally, point `FACTORIO_BI
 - The `funit` mod.
 - The same dependencies as the development environment: `PlanetsLib`,
   `muluna-graphics`, `flib`, `bplib`, `rigor-module`, `item-request-proxy-events`,
-  `module-category-defaults`, and the space-exploration/alien-biomes graphics mods.
+  `module-category-defaults`, `tile-upgrade-planner-muluna`, `enhanced-shadows`,
+  and the space-exploration/alien-biomes graphics mods. These are the required
+  and recommended dependencies that CI downloads for the vanilla mod set.
 - `factorio` must be able to bind `FACTORIO_PORT` (or set another port).
 
 The scenario is started with:
@@ -107,7 +109,7 @@ paths are only reachable by a player (or are otherwise awkward in a headless
 scenario), so `scripts/funit.lua` exposes a `muluna_funit` remote interface **only
 when the `funit` mod is active**:
 
-- `get_storage`, `get_constants`
+- `get_storage`, `get_constants`, `set_technology_level`
 - `get_telescope_data`, `update_telescope`, `get_telescope_signals`
 - `get_telescope_combinator_stats`, `set_telescope_asteroid_signals`
 - `get_telescope_probability`, `get_telescope_min_pollution`,
